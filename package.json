@@ -1,0 +1,12 @@
+{
+  "name": "examora-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Examora role-based online examination portal",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
