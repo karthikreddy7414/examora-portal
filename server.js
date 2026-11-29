@@ -6,7 +6,7 @@ const path = require('path');
 const crypto = require('crypto');
 
 const root = __dirname;
-const dataDir = path.join(root, 'data');
+const dataDir = process.env.DATA_DIR || path.join(root, 'data');
 const dbFile = path.join(dataDir, 'examora-db.json');
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png' };
 

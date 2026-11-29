@@ -27,7 +27,7 @@ Then open `http://localhost:8080`.
 
 ## Deploy online
 
-The project is deployment-ready for any Node.js host. Set the start command to `npm start` and use Node.js 20 or newer. Do not commit `data/examora-db.json`; it contains local user accounts and password hashes. For a real online deployment, use a persistent database rather than the local JSON file, because many free hosts reset local files after redeployment.
+The project is deployment-ready for any Node.js host. Set the start command to `npm start` and use Node.js 20 or newer. Do not commit `data/examora-db.json`; it contains local user accounts and password hashes. In Railway, set `DATA_DIR=/data` and mount a persistent volume at `/data` so account data survives redeployments.
 
 ## Accounts and roles
 
